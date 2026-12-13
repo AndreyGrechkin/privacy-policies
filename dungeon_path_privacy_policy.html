@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Политика конфиденциальности — Путь подземелья</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+            background: #fff;
+        }
+        h1 { font-size: 1.8em; margin-bottom: 10px; color: #1a1a1a; }
+        h2 { font-size: 1.4em; margin-top: 24px; margin-bottom: 12px; color: #1a1a1a; }
+        h3 { font-size: 1.1em; margin-top: 16px; margin-bottom: 8px; color: #1a1a1a; }
+        p { margin-bottom: 12px; }
+        ul { margin-bottom: 12px; padding-left: 24px; }
+        li { margin-bottom: 4px; }
+        a { color: #0066cc; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e0e0e0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+        .lang-switch a {
+            display: inline-block;
+            padding: 6px 14px;
+            background: #f0f0f0;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+        .lang-switch a:hover { background: #e0e0e0; text-decoration: none; }
+        .lang-section { display: none; }
+        .lang-section.active { display: block; }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            font-size: 0.85em;
+            text-align: center;
+            color: #777;
+        }
+        .last-updated { color: #666; font-size: 0.9em; margin-bottom: 20px; }
+        @media (prefers-color-scheme: dark) {
+            body { background: #1a1a1a; color: #e0e0e0; }
+            h1, h2, h3 { color: #ffffff; }
+            .lang-switch { border-bottom-color: #333; }
+            .lang-switch a { background: #2d2d2d; color: #66ccff; }
+            .lang-switch a:hover { background: #3d3d3d; }
+            .footer { border-top-color: #333; color: #888; }
+            a { color: #66ccff; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="lang-switch">
+    <a href="#" data-lang="en">🇬🇧 English</a>
+    <a href="#" data-lang="de">🇩🇪 Deutsch</a>
+    <a href="#" data-lang="fr">🇫🇷 Français</a>
+    <a href="#" data-lang="es">🇪🇸 Español</a>
+    <a href="#" data-lang="pt">🇵🇹 Português</a>
+    <a href="#" data-lang="ru">🇷🇺 Русский</a>
+    <a href="#" data-lang="ja">🇯🇵 日本語</a>
+    <a href="#" data-lang="ko">🇰🇷 한국어</a>
+    <a href="#" data-lang="zh">🇨🇳 简体中文</a>
+    <a href="#" data-lang="it">🇮🇹 Italiano</a>
+</div>
+
+<!-- РУССКИЙ -->
+<div id="lang-ru" class="lang-section">
+    <h1>Политика конфиденциальности</h1>
+    <p><strong>Приложение:</strong> Путь подземелья<br>
+    <strong>Разработчик:</strong> DeFey<br>
+    <strong>Email:</strong> jdefey@gmail.com</p>
+    <p class="last-updated">📅 Дата последнего обновления: <strong>13 декабря 2026 г.</strong></p>
+
+    <h2>1. Общие положения</h2>
+    <p>1.1. Приложение работает полностью офлайн, не требует регистрации и не создаёт аккаунты.</p>
+    <p>1.2. Приложение не собирает геолокацию, не запрашивает доступ к контактам, камере или микрофону.</p>
+
+    <h2>2. Какие данные собираются</h2>
+    <h3>2.1. Yandex Рекламная Сеть</h3>
+    <p>Собирает: рекламный ID, IP-адрес, данные об устройстве, данные о взаимодействии с рекламой. <a href="https://yandex.ru/legal/confidential/">Политика Яндекса</a></p>
+    <h3>2.2. AppMetrica (аналитика)</h3>
+    <p>Собирает обезличенную статистику: события в приложении, технические данные, диагностику. <strong>Геолокация не собирается.</strong> <a href="https://yandex.ru/legal/metrica_termsofuse/">Условия AppMetrica</a></p>
+    <h3>2.3. Ktor (IP-запрос для GDPR)</h3>
+    <p>При первом запуске приложение отправляет запрос на публичный сервис (например, <code>ipwho.is</code>) для определения страны. Это необходимо для показа GDPR-диалога (если страна в ЕС). IP-адрес не сохраняется на сервере разработчика (запрос идёт напрямую к сервису). <a href="https://ipwho.is/">Политика ipwho.is</a></p>
+
+    <h2>3. Передача данных</h2>
+    <p>Данные передаются только Yandex Рекламной Сети, AppMetrica и сервису определения IP (ipwho.is). Приложение не продаёт и не передаёт личные данные третьим лицам.</p>
+
+    <h2>4. Удаление данных</h2>
+    <p>Удалите приложение — все локальные данные (прогресс, инвентарь) будут удалены. Сбросить рекламный ID: Настройки → Google → Реклама → Сбросить рекламный ID.</p>
+
+    <h2>5. Контакты</h2>
+    <p>jdefey@gmail.com</p>
+</div>
+
+<!-- АНГЛИЙСКИЙ -->
+<div id="lang-en" class="lang-section active">
+    <h1>Privacy Policy</h1>
+    <p><strong>App:</strong> Dungeon Path<br>
+    <strong>Developer:</strong> DeFey<br>
+    <strong>Email:</strong> jdefey@gmail.com</p>
+    <p class="last-updated">📅 Last Updated: <strong>December 13, 2026</strong></p>
+
+    <h2>1. General Provisions</h2>
+    <p>1.1. The App works completely offline, does not require registration, and does not create accounts.</p>
+    <p>1.2. The App does not collect location data, does not request access to contacts, camera, or microphone.</p>
+
+    <h2>2. Data Collected</h2>
+    <h3>2.1. Yandex Advertising Network</h3>
+    <p>Collects: advertising ID, IP address, device data, ad interaction data. <a href="https://yandex.com/legal/confidential/">Yandex Policy</a></p>
+    <h3>2.2. AppMetrica (Analytics)</h3>
+    <p>Collects anonymized statistics: in-app events, technical data, diagnostics. <strong>Location is not collected.</strong> <a href="https://yandex.com/legal/metrica_termsofuse/en">AppMetrica Terms</a></p>
+    <h3>2.3. Ktor (IP Request for GDPR)</h3>
+    <p>On first launch, the App sends a request to a public service (e.g., <code>ipwho.is</code>) to determine the country. This is required to show the GDPR dialog (if the country is in the EU). The IP address is not stored on the developer's server (the request goes directly to the service). <a href="https://ipwho.is/">ipwho.is Policy</a></p>
+
+    <h2>3. Data Sharing</h2>
+    <p>Data is transferred only to Yandex Advertising Network, AppMetrica, and the IP determination service (ipwho.is). The App does not sell or transfer personal data to third parties.</p>
+
+    <h2>4. Data Deletion</h2>
+    <p>Uninstall the App — all local data (progress, inventory) will be deleted. Reset advertising ID: Settings → Google → Ads → Reset advertising ID.</p>
+
+    <h2>5. Contact</h2>
+    <p>jdefey@gmail.com</p>
+</div>
+
+<!-- НЕМЕЦКИЙ -->
+<div id="lang-de" class="lang-section">
+    <h1>Datenschutzerklärung</h1>
+    <p><strong>App:</strong> Dungeon Path<br>
+    <strong>Entwickler:</strong> DeFey<br>
+    <strong>E-Mail:</strong> jdefey@gmail.com</p>
+    <p class="last-updated">📅 Letzte Aktualisierung: <strong>13. Dezember 2026</strong></p>
+
+    <h2>1. Allgemeine Bestimmungen</h2>
+    <p>1.1. Die App funktioniert vollständig offline, erfordert keine Registrierung und erstellt keine Konten.</p>
+    <p>1.2. Die App sammelt keine Standortdaten und fordert keinen Zugriff auf Kontakte, Kamera oder Mikrofon an.</p>
+
+    <h2>2. Gesammelte Daten</h2>
+    <h3>2.1. Yandex Werbenetzwerk</h3>
+    <p>Sammelt: Werbe-ID, IP-Adresse, Gerätedaten, Interaktionsdaten mit Werbung. <a href="https://yandex.ru/legal/confidential/">Yandex Richtlinie</a></p>
+    <h3>2.2. AppMetrica (Analyse)</h3>
+    <p>Sammelt anonymisierte Statistiken: App-Ereignisse, technische Daten, Diagnosen. <strong>Standort wird nicht erfasst.</strong> <a href="https://yandex.ru/legal/metrica_termsofuse/">AppMetrica Bedingungen</a></p>
+    <h3>2.3. Ktor (IP-Anfrage für DSGVO)</h3>
+    <p>Beim ersten Start sendet die App eine Anfrage an einen öffentlichen Dienst (z. B. <code>ipwho.is</code>), um das Land zu bestimmen. Dies ist erforderlich, um den DSGVO-Dialog anzuzeigen (wenn das Land in der EU liegt). Die IP-Adresse wird nicht auf dem Server des Entwicklers gespeichert (die Anfrage geht direkt an den Dienst). <a href="https://ipwho.is/">ipwho.is Richtlinie</a></p>
+
+    <h2>3. Datenweitergabe</h2>
+    <p>Daten werden nur an das Yandex Werbenetzwerk, AppMetrica und den IP-Bestimmungsdienst (ipwho.is) weitergegeben. Die App verkauft oder überträgt keine personenbezogenen Daten an Dritte.</p>
+
+    <h2>4. Datenlöschung</h2>
+    <p>Deinstallieren Sie die App — alle lokalen Daten (Fortschritt, Inventar) werden gelöscht. Werbe-ID zurücksetzen: Einstellungen → Google → Werbung → Werbe-ID zurücksetzen.</p>
+
+    <h2>5. Kontakt</h2>
+    <p>jdefey@gmail.com</p>
+</div>
+
+<!-- ФРАНЦУЗСКИЙ -->
+<div id="lang-fr" class="lang-section">
+    <h1>Politique de confidentialité</h1>
+    <p><strong>Application:</strong> Dungeon Path<br>
+    <strong>Développeur:</strong> DeFey<br>
+    <strong>Email:</strong> jdefey@gmail.com</p>
+    <p class="last-updated">📅 Dernière mise à jour: <strong>13 décembre 2026</strong></p>
+
+    <h2>1. Dispositions générales</h2>
+    <p>1.1. L'application fonctionne entièrement hors ligne, ne nécessite pas d'inscription et ne crée pas de comptes.</p>
+    <p>1.2. L'application ne collecte pas de données de localisation, ne demande pas accès aux contacts, à la caméra ou au microphone.</p>
+
+    <h2>2. Données collectées</h2>
+    <h3>2.1. Réseau publicitaire Yandex</h3>
+    <p>Collecte: ID publicitaire, adresse IP, données de l'appareil, interactions avec les publicités. <a href="https://yandex.ru/legal/confidential/">Politique Yandex</a></p>
+    <h3>2.2. AppMetrica (analytique)</h3>
+    <p>Collecte des statistiques anonymisées: événements dans l'application, données techniques, diagnostics. <strong>La localisation n'est pas collectée.</strong> <a href="https://yandex.ru/legal/metrica_termsofuse/">Conditions AppMetrica</a></p>
+    <h3>2.3. Ktor (requête IP pour le RGPD)</h3>
+    <p>Au premier lancement, l'application envoie une requête à un service public (par exemple, <code>ipwho.is</code>) pour déterminer le pays. Cela est nécessaire pour afficher la boîte de dialogue RGPD (si le pays est dans l'UE). L'adresse IP n'est pas stockée sur le serveur du développeur (la requête va directement au service). <a href="https://ipwho.is/">Politique ipwho.is</a></p>
+
+    <h2>3. Partage des données</h2>
+    <p>Les données sont transmises uniquement au réseau publicitaire Yandex, à AppMetrica et au service de détermination IP (ipwho.is). L'application ne vend ni ne transfère de données personnelles à des tiers.</p>
+
+    <h2>4. Suppression des données</h2>
+    <p>Désinstallez l'application — toutes les données locales (progression, inventaire) seront supprimées. Réinitialiser l'ID publicitaire: Paramètres → Google → Publicité → Réinitialiser l'ID publicitaire.</p>
+
+    <h2>5. Contact</h2>
+    <p>jdefey@gmail.com</p>
+</div>
+
+<!-- ИСПАНСКИЙ -->
+<div id="lang-es" class="lang-section">
+    <h1>Política de privacidad</h1>
+    <p><strong>Aplicación:</strong> Dungeon Path<br>
+    <strong>Desarrollador:</strong> DeFey<br>
+    <strong>Email:</strong> jdefey@gmail.com</p>
+    <p class="last-updated">📅 Última actualización: <strong>13 de diciembre de 2026</strong></p>
+
+    <h2>1. Disposiciones generales</h2>
+    <p>1.1. La aplicación funciona completamente sin conexión, no requiere registro y no crea cuentas.</p>
+    <p>1.2. La aplicación no recopila datos de ubicación, no solicita acceso a contactos, cámara o micrófono.</p>
+
+    <h2>2. Datos recopilados</h2>
+    <h3>2.1. Red publicitaria Yandex</h3>
+    <p>Recopila: ID publicitario, dirección IP, datos del dispositivo, interacciones con anuncios. <a href="https://yandex.ru/legal/confidential/">Política de Yandex</a></p>
+    <h3>2.2. AppMetrica (analítica)</h3>
+    <p>Recopila estadísticas anónimas: eventos en la aplicación, datos técnicos, diagnósticos. <strong>No se recopila la ubicación.</strong> <a href="https://yandex.ru/legal/metrica_termsofuse/">Términos de AppMetrica</a></p>
+    <h3>2.3. Ktor (solicitud de IP para GDPR)</h3>
+    <p>En el primer inicio, la aplicación envía una solicitud a un servicio público (por ejemplo, <code>ipwho.is</code>) para determinar el país. Esto es necesario para mostrar el diálogo GDPR (si el país está en la UE). La dirección IP no se almacena en el servidor del desarrollador (la solicitud va directamente al servicio). <a href="https://ipwho.is/">Política de ipwho.is</a></p>
+
+    <h2>3. Compartir datos</h2>
+    <p>Los datos se transfieren solo a la Red publicitaria de Yandex, AppMetrica y el servicio de determinación de IP (ipwho.is). La aplicación no vende ni transfiere datos personales a terceros.</p>
+
+    <h2>4. Eliminación de datos</h2>
+    <p>Desinstala la aplicación — todos los datos locales (progreso, inventario) se eliminarán. Restablecer ID publicitario: Configuración → Google → Anuncios → Restablecer ID publicitario.</p>
+
+    <h2>5. Contacto</h2>
+    <p>jdefey@gmail.com</p>
+</div>
+
+<!-- ПОРТУГАЛЬСКИЙ -->
+<div id="lang-pt" class="lang-section">
+    <h1>Política de Privacidade</h1>
+    <p><strong>Aplicativo:</strong> Dungeon Path<br>
+    <strong>Desenvolvedor:</strong> DeFey<br>
+    <strong>Email:</strong> jdefey@gmail.com</p>
+    <p class="last-updated">📅 Última atualização: <strong>13 de dezembro de 2026</strong></p>
+
+    <h2>1. Disposições gerais</h2>
+    <p>1.1. O aplicativo funciona completamente offline, não requer registro e não cria contas.</p>
+    <p>1.2. O aplicativo não coleta dados de localização, não solicita acesso a contatos, câmera ou microfone.</p>
+
+    <h2>2. Dados coletados</h2>
+    <h3>2.1. Rede de anúncios Yandex</h3>
+    <p>Coleta: ID de publicidade, endereço IP, dados do dispositivo, interações com anúncios. <a href="https://yandex.ru/legal/confidential/">Política Yandex</a></p>
+    <h3>2.2. AppMetrica (analítica)</h3>
+    <p>Coleta estatísticas anônimas: eventos no aplicativo, dados técnicos, diagnósticos. <strong>A localização não é coletada.</strong> <a href="https://yandex.ru/legal/metrica_termsofuse/">Termos AppMetrica</a></p>
+    <h3>2.3. Ktor (solicitação de IP para GDPR)</h3>
+    <p>No primeiro início, o aplicativo envia uma solicitação a um serviço público (por exemplo, <code>ipwho.is</code>) para determinar o país. Isso é necessário para mostrar o diálogo GDPR (se o país estiver na UE). O endereço IP não é armazenado no servidor do desenvolvedor (a solicitação vai diretamente ao serviço). <a href="https://ipwho.is/">Política ipwho.is</a></p>
+
+    <h2>3. Compartilhamento de dados</h2>
+    <p>Os dados são transferidos apenas para a Rede de Anúncios Yandex, AppMetrica e o serviço de determinação de IP (ipwho.is). O aplicativo não vende ou transfere dados pessoais a terceiros.</p>
+
+    <h2>4. Exclusão de dados</h2>
+    <p>Desinstale o aplicativo — todos os dados locais (progresso, inventário) serão excluídos. Redefinir ID de publicidade: Configurações → Google → Anúncios → Redefinir ID de publicidade.</p>
+
+    <h2>5. Contato</h2>
+    <p>jdefey@gmail.com</p>
+</div>
+
+<!-- ЯПОНСКИЙ -->
+<div id="lang-ja" class="lang-section">
+    <h1>プライバシーポリシー</h1>
+    <p><strong>アプリ:</strong> Dungeon Path<br>
+    <strong>開発者:</strong> DeFey<br>
+    <strong>メール:</strong> jdefey@gmail.com</p>
+    <p class="last-updated">📅 最終更新日: <strong>2026年12月13日</strong></p>
+
+    <h2>1. 一般規定</h2>
+    <p>1.1. このアプリは完全にオフラインで動作し、登録は不要で、アカウントも作成しません。</p>
+    <p>1.2. このアプリは位置情報を収集せず、連絡先、カメラ、マイクへのアクセスを要求しません。</p>
+
+    <h2>2. 収集されるデータ</h2>
+    <h3>2.1. Yandex広告ネットワーク</h3>
+    <p>収集する情報：広告ID、IPアドレス、デバイス情報、広告とのやり取り。 <a href="https://yandex.ru/legal/confidential/">Yandexポリシー</a></p>
+    <h3>2.2. AppMetrica（分析）</h3>
+    <p>匿名統計を収集：アプリ内イベント、技術データ、診断情報。<strong>位置情報は収集しません。</strong> <a href="https://yandex.ru/legal/metrica_termsofuse/">AppMetrica利用規約</a></p>
+    <h3>2.3. Ktor（GDPRのためのIPリクエスト）</h3>
+    <p>初回起動時に、アプリは国を特定するために公開サービス（例：<code>ipwho.is</code>）にリクエストを送信します。これは、GDPRダイアログを表示するために必要です（国がEU内の場合）。IPアドレスは開発者のサーバーに保存されません（リクエストはサービスに直接送信されます）。 <a href="https://ipwho.is/">ipwho.isポリシー</a></p>
+
+    <h2>3. データ共有</h2>
+    <p>データはYandex広告ネットワーク、AppMetrica、およびIP特定サービス（ipwho.is）にのみ転送されます。アプリは個人データを第三者に販売または転送しません。</p>
+
+    <h2>4. データ削除</h2>
+    <p>アプリをアンインストールすると、すべてのローカルデータ（進行状況、インベントリ）が削除されます。広告IDのリセット：設定 → Google → 広告 → 広告IDをリセット。</p>
+
+    <h2>5. お問い合わせ</h2>
+    <p>jdefey@gmail.com</p>
+</div>
+
+<!-- КОРЕЙСКИЙ -->
+<div id="lang-ko" class="lang-section">
+    <h1>개인정보 보호정책</h1>
+    <p><strong>앱:</strong> Dungeon Path<br>
+    <strong>개발자:</strong> DeFey<br>
+    <strong>이메일:</strong> jdefey@gmail.com</p>
+    <p class="last-updated">📅 마지막 업데이트: <strong>2026년 12월 13일</strong></p>
+
+    <h2>1. 일반 조항</h2>
+    <p>1.1. 이 앱은 완전히 오프라인으로 작동하며, 등록이 필요하지 않고 계정을 생성하지 않습니다.</p>
+    <p>1.2. 이 앱은 위치 데이터를 수집하지 않으며, 연락처, 카메라 또는 마이크에 대한 액세스를 요청하지 않습니다.</p>
+
+    <h2>2. 수집되는 데이터</h2>
+    <h3>2.1. Yandex 광고 네트워크</h3>
+    <p>수집 항목: 광고 ID, IP 주소, 기기 정보, 광고 상호작용 데이터. <a href="https://yandex.ru/legal/confidential/">Yandex 정책</a></p>
+    <h3>2.2. AppMetrica (분석)</h3>
+    <p>익명 통계 수집: 앱 내 이벤트, 기술 데이터, 진단 정보.<strong>위치 정보는 수집되지 않습니다.</strong> <a href="https://yandex.ru/legal/metrica_termsofuse/">AppMetrica 약관</a></p>
+    <h3>2.3. Ktor (GDPR을 위한 IP 요청)</h3>
+    <p>첫 실행 시 앱은 국가를 확인하기 위해 공개 서비스(예: <code>ipwho.is</code>)에 요청을 보냅니다. 이는 GDPR 대화상자를 표시하는 데 필요합니다(국가가 EU에 있는 경우). IP 주소는 개발자의 서버에 저장되지 않습니다(요청은 서비스로 직접 전송됨). <a href="https://ipwho.is/">ipwho.is 정책</a></p>
+
+    <h2>3. 데이터 공유</h2>
+    <p>데이터는 Yandex 광고 네트워크, AppMetrica 및 IP 확인 서비스(ipwho.is)에만 전송됩니다. 앱은 개인 데이터를 제3자에게 판매하거나 전송하지 않습니다.</p>
+
+    <h2>4. 데이터 삭제</h2>
+    <p>앱을 제거하면 모든 로컬 데이터(진행 상황, 인벤토리)가 삭제됩니다. 광고 ID 재설정: 설정 → Google → 광고 → 광고 ID 재설정.</p>
+
+    <h2>5. 연락처</h2>
+    <p>jdefey@gmail.com</p>
+</div>
+
+<!-- КИТАЙСКИЙ -->
+<div id="lang-zh" class="lang-section">
+    <h1>隐私政策</h1>
+    <p><strong>应用:</strong> Dungeon Path<br>
+    <strong>开发者:</strong> DeFey<br>
+    <strong>邮箱:</strong> jdefey@gmail.com</p>
+    <p class="last-updated">📅 最后更新: <strong>2026年12月13日</strong></p>
+
+    <h2>1. 总则</h2>
+    <p>1.1. 本应用完全离线运行，不需要注册，也不创建帐户。</p>
+    <p>1.2. 本应用不收集位置数据，不请求访问联系人、相机或麦克风。</p>
+
+    <h2>2. 收集的数据</h2>
+    <h3>2.1. Yandex广告网络</h3>
+    <p>收集：广告ID、IP地址、设备数据、广告互动数据。<a href="https://yandex.ru/legal/confidential/">Yandex政策</a></p>
+    <h3>2.2. AppMetrica（分析）</h3>
+    <p>收集匿名统计数据：应用内事件、技术数据、诊断信息。<strong>不收集位置信息。</strong><a href="https://yandex.ru/legal/metrica_termsofuse/">AppMetrica条款</a></p>
+    <h3>2.3. Ktor（GDPR的IP请求）</h3>
+    <p>首次启动时，应用向公共服务（例如<code>ipwho.is</code>）发送请求以确定国家/地区。这是显示GDPR对话框所必需的（如果国家/地区在欧盟）。IP地址不会存储在开发者的服务器上（请求直接发送到服务）。<a href="https://ipwho.is/">ipwho.is政策</a></p>
+
+    <h2>3. 数据共享</h2>
+    <p>数据仅传输给Yandex广告网络、AppMetrica和IP确定服务（ipwho.is）。本应用不向第三方出售或传输个人数据。</p>
+
+    <h2>4. 数据删除</h2>
+    <p>卸载应用即删除所有本地数据（进度、库存）。重置广告ID：设置 → Google → 广告 → 重置广告ID。</p>
+
+    <h2>5. 联系方式</h2>
+    <p>jdefey@gmail.com</p>
+</div>
+
+<!-- ИТАЛЬЯНСКИЙ -->
+<div id="lang-it" class="lang-section">
+    <h1>Informativa sulla privacy</h1>
+    <p><strong>App:</strong> Dungeon Path<br>
+    <strong>Sviluppatore:</strong> DeFey<br>
+    <strong>Email:</strong> jdefey@gmail.com</p>
+    <p class="last-updated">📅 Ultimo aggiornamento: <strong>13 dicembre 2026</strong></p>
+
+    <h2>1. Disposizioni generali</h2>
+    <p>1.1. L'app funziona completamente offline, non richiede registrazione e non crea account.</p>
+    <p>1.2. L'app non raccoglie dati di localizzazione, non richiede accesso a contatti, fotocamera o microfono.</p>
+
+    <h2>2. Dati raccolti</h2>
+    <h3>2.1. Rete pubblicitaria Yandex</h3>
+    <p>Raccoglie: ID pubblicitario, indirizzo IP, dati del dispositivo, interazioni con gli annunci. <a href="https://yandex.ru/legal/confidential/">Informativa Yandex</a></p>
+    <h3>2.2. AppMetrica (analisi)</h3>
+    <p>Raccoglie statistiche anonime: eventi nell'app, dati tecnici, diagnosi. <strong>La posizione non viene raccolta.</strong> <a href="https://yandex.ru/legal/metrica_termsofuse/">Termini AppMetrica</a></p>
+    <h3>2.3. Ktor (richiesta IP per GDPR)</h3>
+    <p>Al primo avvio, l'app invia una richiesta a un servizio pubblico (ad esempio, <code>ipwho.is</code>) per determinare il paese. Questo è necessario per mostrare la finestra di dialogo GDPR (se il paese è nell'UE). L'indirizzo IP non viene memorizzato sul server dello sviluppatore (la richiesta va direttamente al servizio). <a href="https://ipwho.is/">Informativa ipwho.is</a></p>
+
+    <h2>3. Condivisione dei dati</h2>
+    <p>I dati vengono trasferiti solo alla Rete pubblicitaria Yandex, ad AppMetrica e al servizio di determinazione IP (ipwho.is). L'app non vende o trasferisce dati personali a terzi.</p>
+
+    <h2>4. Cancellazione dei dati</h2>
+    <p>Disinstalla l'app — tutti i dati locali (progressi, inventario) verranno cancellati. Reimpostare l'ID pubblicitario: Impostazioni → Google → Annunci → Reimposta ID pubblicitario.</p>
+
+    <h2>5. Contatti</h2>
+    <p>jdefey@gmail.com</p>
+</div>
+
+<div class="footer">
+    <p>© 2026 Путь подземелья / Dungeon Path</p>
+</div>
+
+<script>
+    const langLinks = document.querySelectorAll('.lang-switch a');
+    const sections = {
+        en: document.getElementById('lang-en'),
+        de: document.getElementById('lang-de'),
+        fr: document.getElementById('lang-fr'),
+        es: document.getElementById('lang-es'),
+        pt: document.getElementById('lang-pt'),
+        ru: document.getElementById('lang-ru'),
+        ja: document.getElementById('lang-ja'),
+        ko: document.getElementById('lang-ko'),
+        zh: document.getElementById('lang-zh'),
+        it: document.getElementById('lang-it')
+    };
+
+    function setLanguage(lang) {
+        Object.values(sections).forEach(section => {
+            if (section) section.classList.remove('active');
+        });
+        if (sections[lang]) {
+            sections[lang].classList.add('active');
+            localStorage.setItem('privacyLangDungeon', lang);
+        }
+    }
+
+    langLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const lang = link.getAttribute('data-lang');
+            setLanguage(lang);
+        });
+    });
+
+    const savedLang = localStorage.getItem('privacyLangDungeon');
+    if (savedLang && sections[savedLang]) {
+        setLanguage(savedLang);
+    }
+</script>
+
+</body>
+</html>
